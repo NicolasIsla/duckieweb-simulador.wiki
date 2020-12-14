@@ -28,4 +28,18 @@ Modificar la página Duckieweb original, para que sea capaz de mostrar los valor
 * Unificar el repositorio
 
 
-![](https://i.pinimg.com/originals/bb/40/23/bb40238ddca95988c86b9f6ac66033cd.png)
+```
+       ..---..
+     .'  _    `.
+ __..'  (o)    :
+`..__          ;
+     `.       /
+       ;      `..---...___
+     .'                   `~-. .-')
+    .                         ' _.'
+   :                           :
+   \                           '
+    +                         J
+     `._                   _.'
+        `~--....___...---~' 
+```

@@ -19,8 +19,17 @@ Se cambió la versión del simulador mov_duckieweb --> manual_control, con esto 
 ### Tareas incompletas:
 * Mostrar los valores en la interfaz del duckieweb
 
+## Semana 13
+Esta semana se logró crear la conexión entre el simulador y la duckieweb de modo que esta mostrara los valores de la velocidad del simulador, dando así por terminado el proyecto.
+
+### Tareas completas:
+* Mostrar los valores en la interfaz del duckieweb.
+* Pull request al repositorio original.
+* Arreglar bug de conexión al simulador.
+* Modificar el Readme.md
+
 ## ¿Que se hará la próxima semana?
-Modificar la página Duckieweb original, para que sea capaz de mostrar los valores de la simulación.
+Preparar la presentación de la duckieweb.
 
 
 ### Tareas a completar:

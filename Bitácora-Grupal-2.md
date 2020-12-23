@@ -30,13 +30,6 @@ Esta semana se logró crear la conexión entre el simulador y la duckieweb de mo
 
 ## ¿Que se hará la próxima semana?
 Preparar la presentación de la duckieweb.
-
-
-### Tareas a completar:
-* Mostrar la interfaz
-* Unificar el repositorio
-
-
 ```
        ..---..
      .'  _    `.

@@ -23,6 +23,8 @@ Se cambió la versión del simulador mov_duckieweb --> manual_control, con esto 
 Esta semana se logró crear la conexión entre el simulador y la duckieweb de modo que esta mostrara los valores de la velocidad del simulador, dando así por terminado el proyecto.
 
 ### Tareas completas:
+
+* Unificar el repositorio.
 * Mostrar los valores en la interfaz del duckieweb.
 * Pull request al repositorio original.
 * Arreglar bug de conexión al simulador.
